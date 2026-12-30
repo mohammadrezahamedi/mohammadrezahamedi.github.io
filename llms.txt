@@ -1,0 +1,32 @@
+# Mohammad Reza Hamedi
+
+> VR developer based in Muscat, Oman. Unity, OpenXR and Meta Quest development plus VR game marketing, serving clients across the MENA and GCC region.
+
+## Who
+Mohammad Reza Hamedi is an indie VR game developer, publisher and Unity engineer with 8+ years of experience. Based in Muscat, Oman (UTC+4). Available for contract, B2B and full-time work across Oman, the UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Kuwait, Bahrain and the wider Middle East.
+
+Site: https://mohammadrezahamedi.github.io/
+LinkedIn: https://linkedin.com/in/mohammadreza-hamedi
+GitHub: https://github.com/mohammadrezahamedi
+Contact: see the contact section of the site.
+
+## Services
+- Meta Quest VR game development and publishing (Meta Horizon store)
+- Enterprise VR training simulations (safety, industrial, medical, education)
+- Unity XR development: OpenXR, Quest SDK, MRTK, passthrough and mixed reality
+- WebXR and cross-platform Unity builds (Android, iOS, WebGL)
+- Multiplayer and networking: Photon Fusion, PUN2, Mirror, Vivox voice
+- AR/VR prototyping and technical consulting
+- VR game marketing and store optimisation
+
+## VR game marketing experience
+- Meta Quest store A/B testing of creatives: conversion uplift up to +225%
+- Store page CTR improved from 3% to 10% on Outlaws Assassin
+- 10+ Coming Soon pages published for market validation; 5 reached 4%+ CTR
+- Funnel analysis: impression to click to install to early retention; 80% top retention vs Meta benchmark
+- 6,000+ organic views on Instagram and TikTok in 48 hours for a prototype test
+- Influencer outreach with YouTube VR creator coverage commitments
+- Session metrics: 7.83 min average session, 17.93 min average per user
+
+## Keywords
+VR developer Oman, VR developer Muscat, Unity developer Oman, Meta Quest developer, VR developer UAE, Unity developer Dubai, VR developer Saudi Arabia, XR developer GCC, VR developer Middle East, VR training simulation GCC, VR game marketing, WebXR developer MENA
